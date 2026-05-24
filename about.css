@@ -1,0 +1,448 @@
+html{
+    scroll-behavior: smooth;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: 'Poppins' , sans-serif; */
+}
+
+header{
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    transition: 0.5s ease;
+    background: #f9f9f9;
+    height: 80px;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .5);
+}
+
+header .brand{
+    color: #000;
+    font-size: 1.9em;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 0.2em;
+}
+
+header .navigation{
+    position: relative;
+}
+
+header .navigation .nav-items a{
+  position: relative;
+  color: #000;
+  font-size: 1.3em;
+  font-weight: 500;
+  margin-left: 30px;
+  transition: 0.3s ease;
+  text-decoration: none;
+  
+}
+
+header .navigation .nav-items a:before{
+    content: '';
+    position: absolute;
+    background: #000;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    transition: 0.3s ease ;
+}
+
+header .navigation .nav-items a:hover:before{
+    width: 100%;
+}
+
+#about-home {
+    background-image: linear-gradient(rgba(9, 5, 54, 0.3), rgba(5, 4, 46, 0.7)), url("parallex4.webp");
+    width: 100%;
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+#about-home h2 {
+   color: #fff;
+   font-size: 2.2em;
+   letter-spacing: 1px;
+}
+
+#about-container {
+    display: flex;
+    align-items: center;
+    padding: 8vw 8vw 2vw 8vw;
+}
+
+#about-container .about-img {
+    width: 4 0%;
+    padding-right: 60px;
+}
+
+#about-container .about-img img {
+    width: 100%;
+}
+
+#about-container .about-text {
+    width: 60%;
+    padding: 60px;
+    letter-spacing: 0.5px;
+    font-weight: 1em;
+}
+
+#about-container .about-text h2 {
+    color: #000;
+    padding-bottom: 15px;
+}
+
+#about-container .about-text p,li {
+    color: #686f7A;
+    font-weight: 300;
+}
+
+.benefits {
+     padding: 5vw 8vw 0 8vw;
+     text-align: center ;
+}
+
+.benefits h1{
+    font-size: 2rem;
+}
+
+.benefits .b-base {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-gap: 1rem;
+    margin-top: 50px;
+}
+
+.benefits .b-box {
+    background: #f9f9f9;
+    text-align: start;
+}
+
+.benefits .b-box h3{
+   font-size: 1.2rem;
+   font-weight: 600;
+   color: rgb(46, 46, 59);
+   padding: 13px 0 7px 0;
+}
+
+.benefits .b-box p{
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgb(70, 70, 87);
+    padding: 13px 0 7px 0;
+ }
+
+ .consideration {
+    padding: 10vw 10vw 0 10vw;
+    text-align: center ;
+}
+
+.consideration h1{
+   font-size: 2rem;
+}
+
+.c-box {
+    display: flex;
+    padding: 13px 0 7px 0;
+}
+
+.c-text {
+    text-align: left;
+    padding-top: 30px;
+    margin-left: 20px;
+}
+
+.heading{
+    text-align: center;
+    padding: 1rem;
+    padding-top: 6.5rem;
+}
+
+.heading span {
+    display: inline-block;
+    font-size: 2.5rem;
+    padding: 10px 10px ;
+    padding-left: 20px;
+    padding-right: 20px  ;
+    columns: #444;
+    background: #fff;
+    border: 0.1rem solid black;
+    border-left-width: 1rem;
+    border-right-width: 1rem;
+}
+
+.features {
+   min-height: 100vh;
+   text-align: center;
+}
+
+.features .fea-box-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.features .fea-box-container .fea-box {
+    text-align: center;
+    width: 20rem;
+    padding: 2rem;
+    margin: 2rem;
+    border: 1rem solid rgba(0, 0, 0, .1);
+    box-shadow: 0 0 2rem rgba(0, 0, 0, .1);
+    cursor: pointer;
+    letter-spacing: 0.2px;
+}
+
+.features .fea-box-container .fea-box img{
+    padding-bottom: 10px;
+}
+
+.features .fea-box-container .fea-box h3 {
+    font-size: 1.3rem;
+    color: #444;
+}
+
+.features .fea-box-container .fea-box p{
+    font-size: 1rem;
+    color: #666;
+    padding: 0.2rem;
+}
+
+.features .fea-box-container .fea-box:hover{
+    background: #444;
+}
+
+.features .fea-box-container .fea-box h3:hover {
+    color: #fff;
+}
+
+.features .fea-box-container .fea-box p:hover{
+    color: #fff;
+    
+}
+
+.services {
+    padding: 10vw 10vw 0 10vw;
+    text-align: center;
+}
+
+.services h1 {
+    font-size: 2rem;
+}
+
+.services-text {
+    text-align: left;
+    padding-top: 20px;
+}
+
+.services-text h2 , p {
+    padding: 10px;
+}
+
+footer{
+    background-color: #111;
+}
+.footerContainer{
+    width: 100%;
+    padding: 30px 30px 20px ;
+}
+.socialIcons{
+    display: flex;
+    justify-content: center;
+}
+.socialIcons a{
+    text-decoration: none;
+    padding:  10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50%;
+}
+.socialIcons a i{
+    font-size: 2em;
+    color: black;
+    opacity: 0,9;
+}
+/* Hover affect on social media icon */
+.socialIcons a:hover{
+    background-color: #111;
+    transition: 0.5s;
+}
+.socialIcons a:hover i{
+    color: white;
+    transition: 0.5s;
+}
+.footerNav{
+    margin: 10px 0;
+}
+.footerNav ul{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+.footerNav ul li a{
+    color:white;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+
+}
+.footerNav ul li a:hover{
+    opacity: 1;
+}
+.footerBottom{
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+.footerBottom p{
+    color: white;
+}
+.designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0px 5px;
+}
+@media (max-width: 700px){
+    .footerNav ul{
+        flex-direction: column;
+    } 
+    .footerNav ul li{
+        width:100%;
+        text-align: center;
+        margin: 10px;
+    }
+    .socialIcons a{
+        padding: 8px;
+        margin: 4px;
+    }
+}
+
+@media (max-width: 1040px){
+    header {
+        padding: 12px 20px;
+    }
+    section{
+        padding: 100px 20px;
+    }
+
+    .home .media-icons{
+        right: 15px;
+    }
+
+    header .navigation{
+       display: none;
+    }
+
+    header .navigation.active{
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgba(1,1,1,0.5);
+    }
+
+    header .navigation .nav-items a{
+        color: #222;
+        font-size: 1.2em;
+        margin: 20px;
+    }
+
+    header .navigation .nav-items a:before{
+        background: #222;
+        height: 5px;
+    }
+
+    header .navigation .nav-items{
+        background: #fff;
+        width: 600px;
+        max-width: 600px;
+        margin: 20px;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 5px;
+        box-shadow: 0 5px 25px rgb(1 1 1 / 20%);
+    }
+
+    .menu-btn{
+        background: url(menu1.png)no-repeat;
+        background-size: 30px;
+        background-position: center;
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    .menu-btn.active{
+        z-index: 999;
+        background: url(close1.png)no-repeat;
+        background-size: 25px;
+        background-position: center;
+        transition: 0.3s ease;
+    }
+    
+    #about-container {
+        display: flex;
+        align-items: center;
+        padding: 8vw 8vw 2vw 8vw;
+        flex-direction: column;
+    }
+    
+    #about-container .about-img {
+        width: 100%;
+        padding-right: 60px;
+    }
+    
+    #about-container .about-img img {
+        width: 100%;
+    }
+    
+    #about-container .about-text {
+        width: 100%;
+        padding: 60px;
+        letter-spacing: 0.5px;
+        font-weight: 1em;
+    }
+    
+    #about-container .about-text h2 {
+        color: #000;
+        padding-bottom: 15px;
+    }
+    
+    #about-container .about-text p,li {
+        color: #686f7A;
+        font-weight: 300;
+    }
+}

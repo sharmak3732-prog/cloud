@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" type="icon-x" href="icon.png">
+     <link rel="stylesheet" href="index.css">
+     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+       <h2 class="logo">Cloud Computing</h2>
+       </div>
+       <input type="checkbox" id="check">
+       <label for="check" class="icons">
+         <i class='bx bx-menu' id="menu-icon"></i>
+         <i class='bx bx-x' id="close-icon"></i>
+       </label> 
+       <nav class="navigation">
+        <a href="" class="active" style="--i:0;">Home<span></span></a>
+        <a href="about.html" style="--i:1;">About<span></span></a>
+        <a href="about.html" style="--i:2;">Features<span></span></a>
+        <a href="about.html" style="--i:3;">Services<span></span></a>
+        <a href="" style="--i:4;">Contact<span></span></a>
+       </nav> 
+    </header>
+    <section class="parallex">
+      <video autoplay muted loop id="myVideo" style="background-size: cover;">
+        <source src="background (3).mp4" type="video/mp4">
+      </video>
+      <h2 id="text">
+        <span>Cloud</span>
+        <span>Database</span>
+      </h2>
+      <div id="description">
+      <p>
+       <span>A cloud database is a database that is built to run in a public or hybrid cloud environment</span>
+       <span>It helps an organization organize, store, and manage data.</span>
+       <span>Cloud databases have several advantages over traditional on-site databases,</span>
+      <span>including the ability to accommodate increasing data management needs without increasing infrastructure.
+      </span>
+      </p>
+      <span class="btn">
+        <button><a href="about.html">See More...</a></button>
+      </span>
+      </div>
+      <div class="div2 container">
+        <div class="flex1 reveal">
+          <div class="img1"><img src="background.jpeg" alt="" style="height: 200px; width: 250px; border-radius: 5%;"></div>
+          <div class="img2"><video  autoplay muted loop src="vid1.mp4" style="height: 200px; border-radius: 5%;"></video></div>
+          <div class="img3"><img src="parallex2.jpeg" alt="" style="height: 200px; width: 300px; border-radius: 5%;"></div>
+        </div>
+        <div class="flex2 reveal1">
+        <h1 class="h1">what is cloud computing?</h1>
+        <p class="description1">A cloud database is a type of database service that is hosted and managed by a cloud service
+          provider over the internet. In a cloud database model, the database infrastructure, including servers,
+           storage, and networking resources, is provided and maintained by the cloud provider,
+          allowing users to access and utilize database capabilities remotely via the internet.</p>
+         <p class="description1">A cloud database is a database service built and accessed through a cloud computing platform. 
+          It serves many of the same functions as a traditional database with the added flexibility of cloud computing. Users install 
+          software on a cloud infrastructure to implement the database.</p>
+          <p class="description1">A cloud database enables organizations to push database access to the farthest edge of the network for
+             mobile devices, remote facilities, sensors and internet-enabled goods. This helps to improve scalability and enable applications 
+             to continue running while offline.</p>
+        </div>
+      </div>
+      <div class="div3">
+          <h1 class="h2">Some Cloud Databases</h1>
+          <div class="flex_1">
+             <a href="web.html"><div class="flex3">
+              <div class="flex3_img">
+              <img src="aws2.webp" alt="" style="height: 210px;">
+              </div>
+              <div class="flex3-content">
+                <h3 style="margin: 10px;">Amazon Web Services</h3>
+                <hr>
+                <p style="margin: 10px;"> AWS is one of the market leaders when it comes to DBaaS. Amazon offers various services for data management and integration.</p>
+              </div></a>
+            </div>
+             <a href="web.html "><div class="flex4">
+              <div class="flex4-img">
+                <img src="oracle.jpeg" alt="" style="height: 210px;">
+              </div>
+              <div class="flex4-content">
+                <h3 style="margin: 10px;">Oracle</h3>
+                <hr>
+                <p style="margin: 10px;">Oracle offers enterprise-scale cloud database technology to its users. The database solution uses machine learning to automate database management, ensuring high performance, reliability, and security.</p>
+              </div></a>
+              </div>
+              <a href="web.html" onclick="open"></a><div class="flex5">
+              <div class="flex5-img">
+              <img src="googlecloud.jpeg" alt="" style="height: 210px;">
+              </div>
+              <div class="flex5-content">
+                <h3 style="margin: 10px;">Google Cloud</h3>
+                <hr>
+                <p style="margin: 10px;">Google Cloud Platform (GCP) offers various services that use the same hardware and infrastructure as other Google products. GCP's offer includes a wide range of hosted services for cloud computing, storage, networking, big data, machine learning, IoT, cloud management, etc.</p>
+              </div>
+            </div></a>
+          </div>
+          <div class="flex-2">
+            <a href="web.html"></a> <div class="flex6">
+              <div class="flex6-img">
+                <img src="microsoftazure1.png" alt="" style="height: 210px;">
+                </div>
+                <div class="flex6-content">
+                  <h3 style="margin: 10px;">Microsoft Azure</h3>
+                  <hr>
+                  <p style="margin: 10px;"> Microsoft Azure cloud database is one of the most popular and globally widespread cloud platforms. 
+                    It offers computing, networking, databases, analytics, AI, and IoT services.</p>
+                </div>
+            </div></a>
+            <a href="web.html"><div class="flex7">
+              <div class="flex7-img">
+              <img src="openstack-cloud.jpg" alt="" style="height: 210px;">
+              </div>
+              <div class="flex7-content">
+                <h3 style="margin: 10px;">OpenStack</h3>
+                <hr>
+                <p style="margin: 10px;"> OpenStack is an open-source, highly customizable, and scalable cloud database with a simple architecture and easy deployment. 
+                  The database is developed by the community and based on development milestones,
+                   with a release cycle of about six months.</p>
+              </div>
+            </div></a>
+            <a href="web.html"><div class="flex8">
+              <div class="flex8-img">
+              <img src="mongoDB.jpeg" alt="" style="height: 210px;">
+              </div>
+              <div class="flex8-content">
+                <h3 style="margin: 10px;">MongoDB Atlas</h3>
+                <hr>
+                <p style="margin: 10px;">MongoDB Atlas is a cloud database created and managed by the same team that developed MongoDB.</p>
+              </div>
+            </div></a>
+          </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footer">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-c-circle" viewBox="0 0 16 16">
+          <path d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.146 4.992c-1.212 0-1.927.92-1.927 2.502v1.06c0 1.571.703 2.462 1.927 2.462.979 0 1.641-.586 1.729-1.418h1.295v.093c-.1 1.448-1.354 2.467-3.03 2.467-2.091 0-3.269-1.336-3.269-3.603V7.482c0-2.261 1.201-3.638 3.27-3.638 1.681 0 2.935 1.054 3.029 2.572v.088H9.875c-.088-.879-.768-1.512-1.729-1.512"/>
+        </svg>cloud computing
+
+        <a href="https://www.instagram.com/rdrishabh312" class="fa fa-instagram"></a>
+        <a href="https://twitter.com/rdrishabh312" class="fa fa-twitter"></a>
+        <a href="https://www.facebook.com/" class="fa fa-facebook"></a>
+        <p style="text-align: center;">rdrishabh312@gmail.com</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</body>
+</html>
